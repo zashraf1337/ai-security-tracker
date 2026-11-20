@@ -1735,6 +1735,215 @@ with IR firms and MSSPs for distribution.</p>
 runtime that reasons about agent plans, tool calls, and data lineage,
 with simulation, a 'deny-explain' UX, and auditing built in.</p>
 <p><strong>10. Update cadence</strong></p>
+<p>Quarterly Deep Dive — Week of 2026-11-16</p>
+<p>Window: 2026-07-23 to 2026-11-20 (120 days), with this week (11-13 to
+11-20) as the priority. This is the scheduled quarterly deep dive, 91
+days after the 2026-08-21 one. Five research passes ran in parallel
+(funding and exits; new entrants and aggregator lists; VC, accelerator
+and geographic sweep; people, tools, newsletters and Helmet; stubs and
+tracked-company refresh), about 160 searches in total.</p>
+<p>The week's story is that security platforms are now paying for
+model-building capability. Palo Alto Networks agreed to buy Applied
+Compute for $4.5B in stock, and Corma became a unicorn on its Series A
+three months after its seed. The quarter's story is a backfill: the deep
+dive found 51 companies the weekly cadence had missed, most of them
+steady growers with no headline round in a 7-day window, which is
+exactly the blind spot the deep dive exists to cover.</p>
+<p>Funding Activity</p>
+<p>2026-11-16: Corma raised a $125M Series A at a $1B valuation led by
+NEA, with Sequoia, Khosla and Coatue returning. Total $185M, about 25
+employees. Corma trains its own defensive-security foundation models,
+and it went from a $60M seed (August) to unicorn in roughly three
+months.</p>
+<p>2026-11-18: Vero Security (New York / Tel Aviv) raised an $11M seed
+led by TLV Partners for AI-tool and agent usage governance, and launched
+the AISecurityEngineering.org community.</p>
+<p>2026-11-18: StepSecurity raised a $20M Series A led by Elephant to
+secure AI coding-agent sandboxes, developer machines and CI/CD. Adjacent
+to core scope.</p>
+<p>2026-11-17: Pretxt (Aspen, CO / Dublin) came out of stealth with a
+$5M seed (Deciens Capital) for 'AI supervision': a runtime layer that
+checks every agent action against business rules and steers it back.</p>
+<p>2026-11-10: WhiteMatter (formerly QuilrAI) raised a $20M Series A led
+by Blumberg Capital ($24M total) for guardian agents and an MCP gateway.
+It claims 2.25M agents under management; that is a vendor number.</p>
+<p>~Late October: MintMCP renamed itself Mintive and raised a $7M seed
+led by Cowboy Ventures (Coatue participating; angels include Jeff Dean
+and Andrej Karpathy). 2026-11-02: Applied Compute raised $350M at $3.25B
+(Elad Gil) before the PANW deal.</p>
+<p>Backfilled rounds the weekly runs missed: Tenzai $75M seed (Nov
+2025), Prime Security $20M Series A (Dec 2025), Vijil $17M (Nov 2025),
+Backslash Security $19M Series A (Feb 2026), FriskAI $3.6M pre-seed (Aug
+2026), Askeal $1.1M pre-seed (France, Sep 2026) and Casco ~$13M Series A
+at $100M (July 2026).</p>
+<p>Not logged as a round: Cyera's ~$800M at ~$20B, which Calcalist
+reports is in advanced closing (about $300M from Cyberstarts) but has
+not been announced.</p>
+<p>Exits &amp; M&amp;A</p>
+<p>2026-11-18: Palo Alto Networks signed a definitive agreement to
+acquire Applied Compute for $4.5B in stock (8-K filed with PANW's Q1
+FY27 results). Applied Compute's founders are ex-OpenAI; CEO Yash Patil
+becomes PANW Co-Chief AI Officer. PANW will sell the platform as secure
+training and inference for open-weight models. It's adjacent to our
+scope, but the price is about 1.4x a valuation set 16 days earlier.</p>
+<p>Catch-ups: Proofpoint acquired Acuvity (AI usage governance, Feb
+2026) and Varonis acquired AllTrue.ai (~$150M reported, Feb 2026). Both
+now have company rows behind them.</p>
+<p>Corrections to earlier exits: Meta unwound its Virtue AI acqui-hire
+around 2026-10-02 (Semafor; Meta said the arrangement 'didn't work out
+as planned'). Fortinet's August purchase of the company itself stands,
+so the split-exit pattern now has a third step. CrowdStrike–Orion is
+denied: a CrowdStrike executive told CTech 'We didn't buy Orion.'</p>
+<p>Still rumours, not logged: PANW–Clutch (~$500M cash plus milestones,
+about 50x ~$10M ARR), PANW–Beacon, OpenAI–Trail of Bits (single
+paywalled source).</p>
+<p>New Entrants</p>
+<p>Added 51 Companies rows, each with USP, under-the-hood and tags. This
+week: Vero Security, WhiteMatter, StepSecurity, Pretxt. Earlier in the
+window: FriskAI (agent runtime monitoring for regulated industries),
+Askeal, Applied Compute.</p>
+<p>Fortune Cyber 60 backfill (steady growers with no round in a weekly
+window): Vega ($185M, AI-native security analytics), Outtake ($60M,
+agentic impersonation takedown), Legion ($38M, browser-based AI SOC),
+Fable Security ($31M, AI human-risk) and Method Security ($26M).</p>
+<p>Category-sweep backfill: AiStrike, Airrived, Loti AI
+(deepfake/likeness protection), Backslash Security, Zania (AI GRC),
+DryRun Security, Scalekit (agent auth) and aiFWall.</p>
+<p>Y Combinator security cohort (fetched from the directory): Trident,
+NebuSec, Armorer Labs, Stacktrace, OpenHack, DeepMark, Incandor,
+Antigen, Veria Labs, MindFort, Cotool, ContextFort, GhostEye, Candor,
+LogosGuard, Tracecat, PromptArmor, Unbound, Credal.ai and Casco. Most
+are pre-seed with thin public detail, so their architecture fields
+mostly read 'not disclosed'.</p>
+<p>Accelerator and VC scans: Opnova (Black Hat 2026 Startup Spotlight
+winner), Averlon (CrowdStrike/AWS/NVIDIA 2026 cohort), Nullify,
+Gomboc.ai (Glilot/Hetz) and CloudSEK (India; adjacent). Integrity rows
+for tool maintainers and people: Stacklok (ToolHive), Starseer, AI
+Sequrity Company (Ilia Shumailov) and Aira Security (mcp-armor).</p>
+<p>Considered but not added: Plurai, Way Security, 63SATS, Raven (AI
+angle unclear); Nimble Security, Vivid Security, Alien (too little
+public detail); about 12 other CrowdStrike/AWS/NVIDIA cohort names whose
+sites couldn't be fetched. 'Parameter' in the YC directory is the
+already-tracked Hex Security, renamed.</p>
+<p>Tracked-Startup Updates</p>
+<p>Updated in place: &amp;Truth, Beacon Security, Clutch Security,
+Corma, Cyera, Descope, Geordie AI, Mave Security, MintMCP, NeuralTrust,
+Noma Security, Orion Security, Pentera, Protect AI, Trail of Bits,
+Upwind, Virtue AI. Notable: Corma to Series A/$1B; MintMCP renamed
+Mintive with a $7M seed and an agent-identity repositioning; Descope's
+VERIFY flag cleared ($88M total, Los Altos); Pentera launched Pentera
+Apps (agentic web-app and API pentesting, 11-18) after passing $100M
+ARR; Protect AI's blank Last Updated filled. Gartner's first Emerging
+Market Quadrant for AI Application Security (Sep 2026) named Noma a
+Market Shaper and NeuralTrust a Pioneer, both self-reported. Upwind is
+flagged: SecurityWeek describes a single $400M Series C, while the
+tracker carries $300M + $100M rows.</p>
+<p>Theme Signals</p>
+<p>AI attack frameworks are in real intrusions. Barracuda attributed a
+44-hour cloud intrusion to the open-source ARTEX framework, entered
+through a former vendor's unrevoked key. The FBI says several actors
+have used ARTEX since August, and Google reports ARTEX, CAIRN,
+CyberStrikeAI and HexStrike AI in fully automated attacks.</p>
+<p>The AI toolchain is the supply-chain target. On 11-17 two malicious
+releases of Microsoft's official agent-framework PyPI package dropped a
+credential stealer aimed at Azure managed-identity tokens. Separately,
+Cursor said attackers used a key held at Fireworks AI to push a
+malicious Claude Code extension.</p>
+<p>Analysts formalised the category. Gartner's Emerging Market Quadrant
+for AI Application Security and Forrester's first Agentic Development
+Security Wave both landed this quarter.</p>
+<p>'Supervision' is emerging as a pitch distinct from security: Pretxt,
+FriskAI, Tenet and Outerlimit sell runtime control over whether an
+agent's action is correct for the business (refunds, discounts,
+regulated disclosures), not only whether it's safe.</p>
+<p>Platforms are buying model capability. Applied Compute, Cohere–AISLE,
+CrowdStrike–Fiddler/Dreadnode and Corma's valuation all say owning
+training or post-training is now priced as strategic. Talent deals are
+fragile, though, as Meta–Virtue AI showed.</p>
+<p>Failures &amp; Pivots</p>
+<p>Snyk's June layoffs were about 203 people (~20%), not the ~90 first
+reported, according to a Companies House filing; Snyk is restructuring
+around its AI Security Platform (Invariant Labs). Catch-up: BigID cut
+~150 of 650 in May. No AI-security shutdowns in the window.</p>
+<p>New Venture Ideas</p>
+<p>#97 Agent-toolchain credential firewall for developer machines</p>
+<p>#98 Third-party key-revocation autopilot ('offboarding for machines')
+against AI-speed intruders</p>
+<p>#99 Business-outcome assurance for customer-facing agents (agent QA +
+insurance-grade evidence)</p>
+<p>Details for each are in the Startup Ideas tab.</p>
+<p>People &amp; Thought Leaders</p>
+<p>New: Ilia Shumailov, Carl Hurd, Travis McPeak, Louis Columbus, Xia
+Hua, Jiquan Ngiam. Two are people-to-company links: Ilia Shumailov
+(ex-Google DeepMind) founded AI Sequrity Company, building CaMeL-style
+architectural defences against prompt injection (product and funding
+unverified), and Carl Hurd (ex-Talos) is CTO of Starseer
+(interpretability-based model security).</p>
+<p>Updated: Ross Haleliuk launched CISO MBA on 11-19 and one profile
+says he leads a stealth startup (unverified). Schneier's DEF CON 34
+keynote became the essay 'AI Doesn't Have to Go Rogue to Break the
+World'. Rehberger: 'AI is the security debt collector' (11-10). Joshua
+Saxe's affiliation conflicts (Meta vs Abundant Security), to verify.
+Dawn Song, Bo Li and Sanmi Koyejo are out of Meta MSL with no new
+venture yet, and they are worth watching.</p>
+<p>Tools &amp; Open-Source Releases</p>
+<p>Logged 13: Perplexity Numbat (endpoint security for AI coding agents)
+and BrowseSafe (prompt-injection classifier for browser agents);
+Stacklok ToolHive (containerised MCP runtime); ReVa (Ghidra plus MCP for
+LLM-driven RE); DeepZero (LLM triage of Windows kernel drivers);
+AgentAuditKit (MCP pipeline scanner GitHub Action); Aira Security
+mcp-armor; AWS Open Trajectory Gym; Cursor's open security-agent
+templates; the Tenable SWARM Black Hat winners (Chokepoint Finder,
+ThreatCorraling, Evidence-Backed Vulnerability Investigator); and
+AttriGuard (USENIX Security '26).</p>
+<p>Conference Highlights</p>
+<p>Black Hat USA 2026: Straiker counted 35 of 121 briefings as
+AI-relevant, and Opnova won the Startup Spotlight. DEF CON 34: the AI
+Village ran its first poster track on attacks against agents, including
+agent-to-agent worm propagation over MCP. [un]prompted's second SF
+edition (10-27 to 10-29, chaired by Gadi Evron) had no agenda or
+recordings online yet. NeurIPS 2026 (December) has an Agents in the Wild
+workshop and FLMSec. Hexacon, OBTS, Offensive AI Con and CCS AI-talk
+lineups weren't indexed.</p>
+<p>Newsletter Roundup</p>
+<p>Venture in Security: 'Introducing CISO MBA' (11-19), and on 11-04 an
+argument that channel partners matter more in the AI era. Unsupervised
+Learning #551 (11-12): Grok Build leaking 43,601 share links, a second
+Fireworks AI exposure, and Cyera's 70 malicious AI skills. AISecHub on
+Medium is still lapsed (Telegram active). Software Strategies: Gartner's
+nine cybersecurity trends (only 16% govern third-party AI).</p>
+<p>Helmet Watch</p>
+<p>No Helmet news this week. Competitor movement: MintMCP rebranded to
+Mintive with a $7M seed and now pitches agent identities plus a local
+agent monitor for Claude Code, Cursor and Codex, which overlaps Helmet
+directly. Traceforce (YC S26) launched TraceGraph, an endpoint
+AI-activity graph. JetStream shipped Clearance. Arrakis's $8M seed rests
+on one Polish-language source. Bay and Ultra Security (new direct
+competitors last month) were quiet. WhiteMatter, Pretxt and Vero join
+the agent-governance field.</p>
+<p>Integrity &amp; Process Notes</p>
+<p>Integrity check after the write: 0 hard failures, 0 unexplained
+orphans. Seven integrity rows were added before the check so no exit,
+tool or person pointed at a missing company: Applied Compute, Acuvity,
+AllTrue.ai, Stacklok, Starseer, AI Sequrity Company and Aira Security.
+The check then flagged 2 orphans, both Cursor (Anysphere), as a tool
+maintainer and as Travis McPeak's employer. Cursor is an AI-coding
+vendor, not an AI-security company, so cursor, anysphere and perplexity
+went on the allowlist. Advisory theme mentions: 131, noise as usual.</p>
+<p>Stub pass: AuthMind, Synack, Boost Security, VXControl, AIShield,
+Ontinue (partial: ~$63M single aggregator), Delphi Security (partial:
+product detail). Still unresolved: SymGraph, Occludra, Mathematic,
+Forever Security, FIOR, EmpowerID. Edits that only reworded an existing
+value were reverted. Hygiene carried forward: Exaforce and Token
+Security duplicates (cleanup pass), 31 rows stale beyond 120 days, and
+&amp;Truth's tags fixed to vocabulary IDs.</p>
+<p>Coverage gaps: the VC portfolio scan could reach only Team8, Hetz,
+Glilot, Boldstart, DataTribe and the RSAC Sandbox; YL Ventures and about
+15 other fund pages blocked fetches. Sifted couldn't be fetched
+(Dealroom used as the Europe proxy). KrASIA and BetaKit had nothing in
+scope. Several YC and Fortune Cyber 60 rows rely on directory or
+aggregator data and say so in their notes. Next deep dive due around
+2027-02-18.</p>
 <p>Weekly Update — Week of 2026-11-09</p>
 <p>Window: 2026-11-06 to 2026-11-13 (7 days). Normal weekly run; the
 next quarterly deep dive is due on the 2026-11-20 run (90 days after
