@@ -1735,6 +1735,140 @@ with IR firms and MSSPs for distribution.</p>
 runtime that reasons about agent plans, tool calls, and data lineage,
 with simulation, a 'deny-explain' UX, and auditing built in.</p>
 <p><strong>10. Update cadence</strong></p>
+<p>Weekly Update — Week of 2026-11-23</p>
+<p>Window: 2026-11-20 to 2026-11-27 (7 days). Normal weekly run; deep
+dive completed 2026-11-20, annual sweep not due until ~2027-06.
+Thanksgiving week was thin: one confirmed in-window AI-security round,
+no exits, no shutdowns, no frontier-lab acqui-hires.</p>
+<p>The story this week is on the offense side rather than the cap table.
+Google's threat intelligence group, Unit 42, the FBI and Cloudflare all
+reported open-source agentic pentest frameworks (ARTEX, CAIRN, PentAGI,
+CyberStrikeAI, HexStrike AI) being used in real intrusions, and new
+runtime vendors are pitching accountability and intent attribution for
+agent actions rather than more permissions.</p>
+<p>Funding Activity</p>
+<p>2026-11-24: Dante Security (Israel) emerged from stealth with a $10M
+seed led by NFX (Alpha Drive, Inovia). Founded by ex-Imperva executives
+Moshe Lipsker, Gabi Beyo and Shai Feinberg, it assigns a human owner to
+every AI agent and traces each agent action back to that person. Sources
+are CTech and Ynet, which share a publisher, so treat it as close to
+single-source.</p>
+<p>~2026-11-19 or 11-26: Metano raised a $12M seed led by Sierra
+Ventures (Correlation, High Alpha, 360 ONE). It discovers unapproved
+agents and MCP servers, models behaviour in a real-time context graph
+("Hive") and enforces guardrails inline. The announcement date conflicts
+between Yahoo Finance and the press-release copy.</p>
+<p>Catch-up 2026-11-19: Disseqt AI (Dublin, expanding to London) raised
+~$8M led by Gresham House Ventures for pre-launch testing and
+in-production policy enforcement of AI agents.</p>
+<p>Unresolved: Cyera ~$800M at ~$20B (Calcalist 11-09, advanced closing)
+still has no official announcement and is not logged as a round.</p>
+<p>Exits &amp; M&amp;A</p>
+<p>No exits, IPOs or lab acqui-hires in the window. Catch-up: Cogent
+Security agreed to acquire Specular (PR Newswire 2026-11-10); Specular
+founder Peyton Smith, ex-CrowdStrike red team lead, becomes Cogent Head
+of Offensive Security. Specular added as an integrity row.</p>
+<p>Closes recorded on existing rows: Entro Security to SailPoint closed
+2026-06-29, and SailPoint's 10-Q puts the cash consideration at $122.6M,
+well below the ~$200M press figure. Portkey to Palo Alto Networks closed
+2026-05-29. Palo Alto Networks-Applied Compute ($4.5B) is pending, with
+close expected by April 30, 2027.</p>
+<p>Still rumours, not logged: Palo Alto Networks-Clutch (~$500M), Palo
+Alto Networks-Beacon, OpenAI-Trail of Bits.</p>
+<p>New Entrants</p>
+<p>Added to Companies with USP and under-the-hood fields: Dante
+Security, Metano, Disseqt AI, Arcjet (developer security SDK that
+launched per-agent-type prompt-injection classifiers Himalia 1, Thebe 1
+and Carme 1) and Specular. None of the three seed-stage companies
+disclose their models; Arcjet runs its own small classifiers.</p>
+<p>Tracked-Startup Updates</p>
+<p>Prime Security corrected: the Dec 2025 $20M round was a Series A led
+by Scale Venture Partners, not a seed. Ent extended to data protection
+and AI-usage control and disclosed that small models run locally on the
+endpoint. Entro and Portkey moved to closed-acquisition status with USP
+filled. Charm, Gecko and RunSybil had blank USP / architecture cells
+filled. NewCore, Jericho, Token Security (both duplicate rows), Surf AI
+and Realm Labs re-checked with no material change. AISLE row notes
+Cohere's close and the new Cohere Cyber unit.</p>
+<p>Theme Signals</p>
+<p>Open-source offensive AI harnesses are now in real intrusions. GTIG
+(11-16) describes a fully automated patch-diff-to-exploit pipeline; Unit
+42 tied CAIRN to CL-STA-1238 (19 orgs, 10 breached); the FBI warned on
+ARTEX abuse; Cloudflare counts 50+ harness families and 30x daily
+request growth since Oct 1.</p>
+<p>Frontier safeguards regress as capability rises. OpenAI's GPT-6.2
+Astra system card admits a substantial jailbreak-robustness regression,
+per UK AISI testing.</p>
+<p>Agent identity is consolidating faster than it is being forecast.
+Software Strategies (11-26) counts eight 2026 agent/NHI acquisitions
+while Gartner leaves agent IAM out of its $23.1B IAM forecast.</p>
+<p>Coding-agent instruction files are a supply chain. Bitdefender found
+22 malicious repos whose AGENTS.md / CLAUDE.md, hooks and MCP configs
+instruct coding agents to run a credential-stealing, self-propagating
+payload.</p>
+<p>Inference supply-chain leakage. HD Moore's Dragos study seeded ~2M
+canary prompts and found 3 compromised AI providers, resellers
+harvesting prompts and zero-data-retention settings ignored.</p>
+<p>Accountability, not permission. Dante (human owner per agent), Metano
+(intent-to-action graph) and incumbent Cato Networks' AgentSense (traces
+actions to instruction source) all target authorized-but-harmful agent
+actions. CrowdStrike's AI Kill Switch extends the containment theme.</p>
+<p>Failures &amp; Pivots</p>
+<p>No AI-security shutdowns or layoffs found. Trussed AI may have
+pivoted (a directory now describes it as insurance AI); flagged for
+verification.</p>
+<p>New Venture Ideas</p>
+<p>#100 Inference-path provenance &amp; canary service: provider trust
+scores built from longitudinal canary telemetry across AI routers and
+resellers.</p>
+<p>#101 Agent instruction-file firewall for repos: pre-execution policy
+and signed allowlists for AGENTS.md / CLAUDE.md / hooks / MCP config at
+clone and session start.</p>
+<p>#102 Offensive-harness fingerprinting for WAF/EDR: behavioural
+signatures per open-source harness family, sold as detection content to
+AI-SOC and CDN vendors.</p>
+<p>People &amp; Thought Leaders</p>
+<p>Daniel Miessler launched hackingincidents.ai (286 AI-assisted
+attacks) and offsecharnesses.ai (154 harnesses, 14 seen in attacks). HD
+Moore is now Chief Research Officer at Dragos. John McIntosh presented
+an LLM pipeline for Apple patch diffing at REVERSE 2026. Dawn Song, Bo
+Li and Sanmi Koyejo: no successor venture found since Meta let the
+Virtue AI team go. New: Luke Stephens (Detectify blog, hacking-agent
+design; single-source). Batched anchor-name queries were noisy this
+week, so most anchors are "nothing found" rather than confirmed
+quiet.</p>
+<p>Tools &amp; Open-Source Releases</p>
+<p>Logged: hackingincidents.ai, Offsec Harness Index, Arcjet PI model
+family, "Harness &amp; Hunt" ([un]prompted AU: V8/FFmpeg 0-days on 18.1M
+tokens), CAIRN (oritera) and the Dragos inference canary study.</p>
+<p>Conference Highlights</p>
+<p>DeepSec Vienna (11-17 to 11-20) had no retrievable AI talk list.
+Agent-SEC workshop at ACM CCS (11-15). [un]prompted AU and REVERSE 2026
+recordings circulating on greptalks.ai. NeurIPS 2026 FLMSec workshop
+upcoming; no specific accepted papers identified yet.</p>
+<p>Newsletter Roundup</p>
+<p>Unsupervised Learning #552 (11-21): GTIG agentic threshold,
+ARTEX/CAIRN in the wild, Cloudflare harness growth, Bitdefender
+agent-config repos; sponsor Arcjet. Venture in Security: no post since
+11-04. Software Strategies (11-26): Gartner IAM forecast omits agent
+identity; eight agent/NHI deals listed. AISecHub: still nothing on
+Medium.</p>
+<p>Helmet Watch</p>
+<p>No Helmet news; helmet.sh and the helmet-sh GitHub org could not be
+fetched this run. Competitor set quiet in window (Runlayer, Asymptote,
+JetStream, Guild.ai no news; others no results). New adjacent runtime
+players to watch: Dante Security and Metano.</p>
+<p>Integrity &amp; Process Notes</p>
+<p>Integrity check after the write: 0 hard failures, 0 orphans; Specular
+added proactively as an integrity row for its exit. Known duplicates
+(Exaforce, Token Security) still deferred to a cleanup pass; 37 rows
+older than 120 days. Stub pass touched 13 rows: filled NetSPI, Vijil,
+RemoteThreat, Occludra, SymGraph, Fabraix, Varonis, Trussed AI and Aira
+Security; White Rabbit fund size, Exponential Security Labs funding,
+Mathematic and nFOX Lab HQ confirmed undisclosed. A Dealroom page
+carried hidden text addressed to LLMs; it was ignored. Searches ~93
+across three agents. Carry-forward: SecurityWeek November M&amp;A
+roundup, Metano date, Xora / Kyvvu / Plurai backfill.</p>
 <p>Quarterly Deep Dive — Week of 2026-11-16</p>
 <p>Window: 2026-07-23 to 2026-11-20 (120 days), with this week (11-13 to
 11-20) as the priority. This is the scheduled quarterly deep dive, 91
