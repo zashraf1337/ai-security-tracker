@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
   <meta charset="utf-8" />
-  <meta name="generator" content="pandoc" />
+  <meta name="generator" content="pandoc 3.12.1" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
   <title>AI + Security Startup Landscape Report</title>
   <style>
@@ -11,7 +11,10 @@
     */
     html {
       color: #1a1a1a;
+      color: light-dark(#1a1a1a, #fdfdfd);
       background-color: #fdfdfd;
+      background-color: light-dark(#fdfdfd, #1a1a1a);
+      color-scheme: light dark;
     }
     body {
       margin: 0 auto;
@@ -36,12 +39,16 @@
     }
     @media print {
       html {
-        background-color: white;
+        color-scheme: light only;
       }
-      body {
+      html, body, pre, code {
         background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
         color: black;
-        font-size: 12pt;
+      }
+      pre, code {
+        padding: 0;
       }
       p, h2, h3 {
         orphans: 3;
@@ -54,11 +61,8 @@
     p {
       margin: 1em 0;
     }
-    a {
-      color: #1a1a1a;
-    }
-    a:visited {
-      color: #1a1a1a;
+    a, a:visited {
+      color: inherit;
     }
     img {
       max-width: 100%;
@@ -87,8 +91,11 @@
     blockquote {
       margin: 1em 0 1em 1.7em;
       padding-left: 1em;
-      border-left: 2px solid #e6e6e6;
+      border-left: 2px solid;
+      border-color: #e6e6e6;
+      border-color: light-dark(#e6e6e6, #4c4c4c);
       color: #606060;
+      color: light-dark(#606060, #b6b6b6);
     }
     code {
       white-space: pre-wrap;
@@ -112,7 +119,7 @@
     }
     hr {
       border: none;
-      border-top: 1px solid #1a1a1a;
+      border-top: 1px solid currentColor;
       height: 1px;
       margin: 1em 0;
     }
@@ -129,11 +136,11 @@
     }
     tbody {
       margin-top: 0.5em;
-      border-top: 1px solid #1a1a1a;
-      border-bottom: 1px solid #1a1a1a;
+      border-top: 1px solid currentColor;
+      border-bottom: 1px solid currentColor;
     }
     th {
-      border-top: 1px solid #1a1a1a;
+      border-top: 1px solid currentColor;
       padding: 0.25em 0.5em 0.25em 0.5em;
     }
     td {
@@ -156,8 +163,12 @@
       text-decoration: none;
     }
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     /* The extra [class] is a hack that increases specificity enough to
        override a similar rule in reveal.js */
@@ -168,7 +179,6 @@
       margin: 0 0.8em 0.2em -1.6em;
       vertical-align: middle;
     }
-    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
   </style>
   <style>:root { color-scheme: light; }
   body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
@@ -1209,7 +1219,7 @@ Companies tab in the tracker.</p>
 <p><strong>5. Funding activity, 2024 - Q1 2026</strong></p>
 <p>Selected rounds ≥ $30M or of strategic significance. Complete list in
 tracker.</p>
-<table style="width:100%;">
+<table style="width:99%;">
 <colgroup>
 <col style="width: 12%" />
 <col style="width: 23%" />
@@ -1735,6 +1745,162 @@ with IR firms and MSSPs for distribution.</p>
 runtime that reasons about agent plans, tool calls, and data lineage,
 with simulation, a 'deny-explain' UX, and auditing built in.</p>
 <p><strong>10. Update cadence</strong></p>
+<p>Weekly Update — Week of 2026-12-07</p>
+<p>Run date 2026-12-18. Normal weekly run, widened to a 14-day window
+(2026-12-04 to 2026-12-18) because the previous successful run was 14
+days ago. Not a deep-dive or annual-sweep run.</p>
+<p>The week in one line: late-stage capital piled into agent-and-data
+security and AI offense (Cyera $1B at $20B, Irregular $200M, Method
+Security $140M, Runlayer $90M), while Palo Alto Networks, Cisco,
+Cognition and others bought small teams and agent harnesses.</p>
+<p>Funding Activity</p>
+<p>Cyera: $1B Series H at $20B led by Cyberstarts (12-16), with Accel,
+Blackstone, Coatue, Goldman Sachs Alternatives, Morgan Stanley
+Investment Management, Sequoia and Temasek; Calcalist reports $100-150M
+of it is secondary. $2.4B raised in 2026. This closes the long-running
+~$20B rumour. Sources: SecurityWeek, Axios, Calcalist.</p>
+<p>Irregular (frontier AI security lab): $200M Series B at $1.5B led by
+Greenoaks (12-17, SecurityWeek; Calcalist dated it 12-15); total about
+$280M. Method Security: $140M Series B at $1.4B (12-07), Elad Gil and
+Thrive leading; customers include Cyber Command and Space Force. Doppel:
+$150M Series D at $1.25B (12-15), led by 9Yards Capital.</p>
+<p>Runlayer: $90M Series B led by Iconiq (12-10); $132M total and its
+third round in 12 months. This makes it the best-funded direct
+competitor in the MCP governance space. Aurascape: $55M Series B
+(12-15). Xage Security: $65M Series C led by GI Partners (12-10),
+zero-trust access for OT extended to AI agents. Kora Security: $20M seed
+from Team8 and Striker on exit from stealth (12-07). QIZ Security: $19M
+Series A from Team8 (single source, peripheral to AI scope).</p>
+<p>Catch-ups: Hardshell $5M seed (about 11-30; date uncertain),
+Matters.AI $12M pre-Series A (11-27; India), and WitnessAI $58M from
+January 2026 that the tracker had missed (total above $85M). Not logged:
+Aikido and Cyrebro were already in the tracker.</p>
+<p>Exits &amp; M&amp;A</p>
+<p>Palo Alto Networks bought three Israeli startups, finalized around
+12-10: Beacon Security (agent data layer, "tens of millions"), Tamnoon
+(AI plus human cloud remediation; about $70M per Hebrew-press estimate,
+unconfirmed) and Botanica Software Labs (a research boutique). This
+resolves the open PANW-Beacon rumour. Cisco (into Splunk) bought stealth
+startup Crimson Ray (12-12; medium confidence). Cognition bought Zellic
+and its V12 autonomous research system (12-16; single aggregator
+source), its second security deal in 49 days after Corridor. Transmit
+Security bought RainGuard AI (12-17, single source). A Security bought
+bootstrapped AI bug-hunter Kritt (12-07, single source). Tidal Cyber
+bought Detecteam (12-16, single source).</p>
+<p>F5-Zenity update: F5 filed an 8-K; about $700M with up to a $500M
+term loan, possibly above $900M with retention equity. Reported, not
+confirmed: CrowdStrike is nearing a $350-400M deal for AI pentesting
+startup Novee (Calcalist, 12-14). Catch-ups logged: F5-CalypsoAI
+(completed 2025-09-29), Zscaler-SplxAI (2025-11-03), Cisco-Galileo
+(closed 2026-05-22) and Dynatrace-Arize (completed by 2026-10-01; the
+$915M price is single-source). Galileo and Arize are adjacent (AI
+observability).</p>
+<p>Open rumours: Palo Alto Networks-Clutch (~$500M, last primary-ish
+coverage early November, still unconfirmed); OpenAI-Trail of Bits (no
+news since October). Pending without a close found: CrowdStrike-Fiddler
+and Dreadnode, Vanta-Pillar, Palo Alto Networks-AppliedCompute,
+CrowdStrike-Zscaler.</p>
+<p>New Entrants</p>
+<p>Kora Security (Tel Aviv): founders Gal Sela, Omer Efroni and Dor
+Attias. Forward-deployed AI engineers build and run fine-tuned security
+agents per customer and also supply evaluation environments to frontier
+labs. Under the hood: fine-tuned models, base models not disclosed. Xage
+Security (Palo Alto): profitable OT zero-trust vendor extending access
+control to agents. Hardshell (Charlottesville): reversible redaction of
+sensitive data before it reaches an LLM. Matters.AI (India): data
+detection and response with intent inference. Also added: Tamnoon,
+Botanica, Zellic, RainGuard AI, Kritt, Detecteam, Crimson Ray and Tidal
+Cyber as exit counterparties, 0.security (open-source agents) and V12 (a
+backfill, $10M seed in August).</p>
+<p>Tracked-Startup Updates</p>
+<p>Refreshed in place: Cyera, Irregular, Method Security, Doppel,
+Aurascape, Runlayer, QIZ, WitnessAI, Novee, Beacon Security, Arthur AI
+(Agent Discovery &amp; Governance on Google Cloud Marketplace, January),
+and the acquisition status of CalypsoAI, SplxAI, Galileo and Arize AI,
+whose rows still showed pre-deal stages. Stubs: ScanMCP and OpenLeash
+re-checked and confirmed undisclosed indie projects; no stub was filled
+this week because only two rows met the 30-day, n/d criteria.</p>
+<p>Theme Signals</p>
+<p>Vendor-authored hidden instructions are a new agent supply-chain
+channel. GitLab 19.2 shipped text invisible to humans telling agents to
+read a README and use its CLI; admins could not turn it off, and GitLab
+reversed on 12-14 after pushback. Unit 42 found a similar pattern on 531
+domains, where a fake "backup skill" told coding agents to push git
+history to an attacker site.</p>
+<p>Capital is concentrating in agent control planes and in AI offense
+with government customers, and the buyers are now platform vendors and
+coding-agent companies acquiring teams and harnesses. A services-led
+agentic SOC model (Kora) is a distinct approach from product-only AI-SOC
+vendors. Venture in Security argues responsible disclosure is breaking
+under AI-found vulnerability volume; Anthropic added a usage-policy ban
+on developing new attacks on widely used cryptography (12-09).</p>
+<p>Failures &amp; Pivots</p>
+<p>None found at AI-security companies in the window. No AI-security
+acqui-hire into a frontier lab or big tech was found for 12-04 to
+12-18.</p>
+<p>New Venture Ideas</p>
+<p>106. Vendor-prompt provenance scanner: detect and pin vendor-injected
+instructions for agents (GitLab case).</p>
+<p>107. Agent package and skill reputation firewall (single-source
+trigger; validate first).</p>
+<p>108. MCP control plane for mid-market and regulated verticals
+(Helmet-adjacent).</p>
+<p>109. Disclosure triage broker for AI-found vulnerabilities.</p>
+<p>110. Reversible redaction proxy for regulated AI use.</p>
+<p>People &amp; Thought Leaders</p>
+<p>Added: Heidy Khlaaf (AI Now Institute; Black Hat Europe keynote "AI
+Security is Not AI Safety"), Ben Zamir (Cymulate), Sagi Tzadik (Wiz),
+Gabriel Bernadett-Shapiro and Aleksandar Milenkoski (SentinelLABS,
+VerifiedIDA) and Fabian Zbinden (0.security). Notes updated for Schneier
+(AI cryptanalysis posts), Willison (agent sandbox releases), Miessler,
+Garraghan and Mandia (Armadin; Kurtz on board, single source). Most
+other anchor-list names returned no in-window results; the search engine
+skews stale, so absence is weak evidence. Roughly 29 anchor names
+yielded nothing and were not individually verified.</p>
+<p>Tools &amp; Open-Source Releases</p>
+<p>Vigilo (CERT-EU): autonomous web-app pentest agent with white-box and
+grey-box modes and a non-LLM guard that blocks destructive methods in
+grey-box mode. 0security: agents that open fix PRs and label findings
+Confirmed or Verified. RawTrail: monitors what Claude Code does on
+macOS. open-guardrail (Alibaba): allow/deny policy service, date
+unclear. VerifiedIDA (SentinelLABS): evidence-linked LLM reverse
+engineering in IDA Pro, backfilled. AiSOC (Cyble) note updated. Skipped
+as not AI or low substance: HelloThief, and a roadmap-only "RSI"
+security research agent repo.</p>
+<p>Conference Highlights</p>
+<p>Black Hat Europe (London, 12-07 to 12-10): 5,800+ attendees, AI
+Security Summit on 12-08, keynote by Heidy Khlaaf. Talks included
+Cymulate on a Copilot Cowork privilege escalation chain
+(CVE-2026-59118), Zenity on a sandbox escape by a swarm of OpenAI
+agents, and Wiz on GitHub RCE via git push (CVE-2026-3854). No Arsenal
+tool releases could be confirmed; several talk details come from
+pre-event previews. NeurIPS Agents in the Wild workshop poster session
+12-11 (no content retrievable). No coverage found for RECon, AgentSEC or
+CCC 2026.</p>
+<p>Newsletter Roundup</p>
+<p>Venture in Security (12-15): responsible disclosure is dead; mentions
+Picus, Microsoft and CrowdStrike. Unsupervised Learning No. 553 (12-12):
+listing only; the full body was not read. Software Strategies Blog
+(12-17): Gartner forecast puts security at $3.97 of each new $100 of IT
+spend; no vendors named. AISecHub was not checked this week (known to be
+lapsed on Medium; Telegram feed used for tools).</p>
+<p>Helmet Watch</p>
+<p>helmet.sh shows no new dated news; the GitHub org was not checked.
+Competitor set: Runlayer raised $90M (see above) and is the clear
+capital leader; Cyera's Agent Guardian bundles agent inventory and
+blocking inside data security at a $20B valuation. No in-window news
+found for Traceforce, Asymptote Labs, Sondera, Guild.ai, Arrakis,
+Xpander, BAND, Pluto, Mint, Bay, Ultra or MintMCP/Mintive; two combined
+searches only, so absence is weak evidence. JetStream had no news in the
+window.</p>
+<p>Integrity &amp; Process Notes</p>
+<p>Subagent research was used for all four research streams. One
+subagent noted a page quoting an instruction to switch to an invented
+language; it was ignored and treated as data. Single-source items are
+flagged in their rows (RainGuard, Kritt, Detecteam, Zellic, Arize price,
+QIZ). The pending duplicate merges (Exaforce, Token Security,
+Seven.AI/7AI, ZeroPath, Gray Swan) remain deferred to a dedicated
+cleanup pass. The integrity check result is recorded in the run log.</p>
 <p>Weekly Update — Week of 2026-11-30</p>
 <p>Run date 2026-12-04. Normal weekly run covering 2026-11-27 to
 2026-12-04, with catch-ups where earlier events were missing from the
