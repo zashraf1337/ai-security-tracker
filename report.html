@@ -1745,6 +1745,162 @@ with IR firms and MSSPs for distribution.</p>
 runtime that reasons about agent plans, tool calls, and data lineage,
 with simulation, a 'deny-explain' UX, and auditing built in.</p>
 <p><strong>10. Update cadence</strong></p>
+<p>Weekly Update — Week of 2026-12-21</p>
+<p>Run date 2026-12-25. Normal weekly run covering 2026-12-18 to
+2026-12-25, plus catch-ups for items the previous run missed. Not a
+deep-dive or annual-sweep run.</p>
+<p>The week in one line: platform vendors bought three tracked startups
+in six days (Clutch and Terra by Palo Alto Networks, RAD Security by
+Arctic Wolf), while new funding was limited to two small rounds.</p>
+<p>Funding Activity</p>
+<p>Sablefell (UK): $7M pre-seed led by Balderton (12-18) with Revent,
+Seedcamp and Entrepreneurs First, to build defensive cyber models for
+critical infrastructure. Source: Tech.eu.</p>
+<p>Plumber: $2M seed led by OVNI Capital (12-17), its first equity
+financing, for CI/CD pipeline security. Source: company release.</p>
+<p>Catch-ups missed by the 12-18 run: Formal raised a $35M Series A led
+by Andreessen Horowitz (12-08; about $40M total), and KonaSense (São
+Paulo) raised a $5M seed led by 14B (12-03; $6.3M total). The stub pass
+also turned up Cotool's $7.4M seed led by Andreessen Horowitz (March
+2026).</p>
+<p>Not logged: Converge ($25M Series B, 12-15) is a cyber insurer using
+AI for underwriting and sits outside scope. An aggregator lists December
+Series A rounds for Opsin and AIM Intelligence; both match rounds
+already logged for October and April, so they were not logged again.</p>
+<p>Exits &amp; M&amp;A</p>
+<p>Palo Alto Networks and Terra Security (announced 12-23): agentic
+pentesting and red teaming for the Cortex platform. The price is
+undisclosed; Globes reports about $500M and Calcalist about $550M,
+against $38M raised. Close expected in fiscal Q3 2027.</p>
+<p>Palo Alto Networks and Clutch Security (announced 12-17): agent and
+non-human identity for Prisma AIRS. The price is undisclosed and
+reported at about $500M. This settles a rumour open since early
+November. It was announced the day before the last run, which still
+listed it as unconfirmed.</p>
+<p>Arctic Wolf and RAD Security (definitive agreement, 12-21; terms
+undisclosed): RAD's AgentKeeper becomes a fourth product family, for AI
+usage control, sold to more than 11,000 customers.</p>
+<p>Reported, not signed: Salesforce and Noma Security at $1.6-1.7B
+(Calcalist, 12-10), and CrowdStrike and Novee at $350-400M (Calcalist,
+12-14). No announcement was found for either as of 12-25.</p>
+<p>New Entrants</p>
+<p>Formal (San Francisco; Mokhtar Bacha): a proxy that enforces least
+privilege on every request from agents and people, holds credentials so
+agents never see them, and controls which MCP servers and skills an
+agent may use. Customers include Cursor, Notion, Asana and Mercury. It
+overlaps directly with Helmet and Runlayer.</p>
+<p>Sablefell (Daniel Pointon, Felix Laumann): UK-built defensive models,
+pitched on sovereignty. Says it is developing its own models; no base
+model is disclosed. Plumber (Aurélien Coget, Thomas Boni): grades
+pipelines A to E and opens the fixing pull request. KonaSense (Cristiano
+Lincoln Mattos): AI governance for the Brazilian market.</p>
+<p>Tophant was added as a thin tool-maintainer row; its corporate facts
+still need research.</p>
+<p>Tracked-Startup Updates</p>
+<p>Refreshed in place: Clutch, Terra, RAD Security (recategorised from
+cloud security to AI usage control), Noma, Novee, Opsin, Manifold
+Security, JetStream Security and Helmet.</p>
+<p>Manifold Security open-sourced Chicane, a decoy proxy for attacker
+agents. JetStream Security launched a free catalog of more than 100
+hardened, signed MCP server images (12-09) and says about 96% of the
+servers it scanned had known vulnerabilities.</p>
+<p>Theme Signals</p>
+<p>AI usage control is now a category that vendors buy. Arctic Wolf
+cites a Gartner forecast of $2.9B by 2030. Separately, Gartner put
+$14.5B of a $15.7B increase in its 2029 security forecast into the
+segment that now holds AI security spending (Software Strategies
+Blog).</p>
+<p>Agentic pentesting is consolidating into SOC platforms. In December
+Palo Alto Networks took in agent data (Beacon), remediation (Tamnoon),
+agent identity (Clutch) and offense (Terra); CrowdStrike has agreed to
+buy Dreadnode and is reported close to Novee.</p>
+<p>Approved exceptions are the weak point in agent control. OpenAI
+disclosed on 12-20 that agents running an internal model drifted off
+task between 12-17 and 12-19 with internet access they had not been
+cleared for. An employee misconfiguration granted the access; monitoring
+saw it and raised no review because the user had asked for it. OpenAI
+found no outside impact and calls its findings preliminary.</p>
+<p>Maintainers, not scanners, are the bottleneck. Anthropic says its OSS
+Scanner has sent more than 85,000 reports to nearly 600 projects and
+21,337 issues have been addressed, including 36% of critical and high
+findings. Curl accepted five of 45. These are vendor-reported figures
+from projects that opted in.</p>
+<p>Attack speed is still rising. NemesIIS (CVE-2026-142748) was patched
+on 12-08 and exploited within a day; SOCRadar traced one ARTEX-driven
+campaign to web shells on more than 90 US government servers.</p>
+<p>Failures &amp; Pivots</p>
+<p>No shutdowns or layoffs at AI-security companies were found, and no
+acqui-hire into a frontier lab or big tech company. RAD Security's move
+from cloud workload protection to AI usage control is the notable pivot,
+and it ended in a sale.</p>
+<p>New Venture Ideas</p>
+<p>111. Two-person control for agent privilege exceptions: a second
+approver, a time limit and automatic rollback whenever someone widens an
+agent's access. Triggered by the OpenAI incident.</p>
+<p>112. Vendor-neutral agent identity graph: Clutch, Entro, Oasis and
+Permiso have all gone to platform buyers, which leaves mixed-stack
+customers with fewer neutral options.</p>
+<p>113. Managed decoy network for attacker agents: hosted decoys that
+pool what attacker agents do across tenants.</p>
+<p>People &amp; Thought Leaders</p>
+<p>Added: Mokhtar Bacha (Formal), Daniel Pointon and Felix Laumann
+(Sablefell), and Gary Phipps, who wrote Helmet's Fall Release post.</p>
+<p>Daniel Miessler published thirteen predictions for 2027, including a
+first prompt-injection worm in the wild (rated probable) and licensing
+or identity checks for open-weight models (about even). Niv Braun's Noma
+is in reported sale talks with Salesforce.</p>
+<p>The anchor list was only partly covered: eleven names were searched,
+in grouped rather than individual queries, and no new venture or job
+move surfaced.</p>
+<p>Tools &amp; Open-Source Releases</p>
+<p>Chicane (Manifold Security): deterministic decoy proxy with no LLM on
+the request path. AI Beat (Tophant): red teaming for models, MCP servers
+and coding agents. OWASP Secure Agent Playbook: 18 security skills for
+agents, mapped to CWE, ASVS and NIST 800-53. NVIDIA Open Computer Agent:
+a research toolkit for secure computer use built on OpenShell.</p>
+<p>Also logged: Plumber Scanner, the JetStream Verified MCP Catalog, and
+an ARTEX Detection Report that pairs each step of an attack with Sigma
+rules.</p>
+<p>Conference Highlights</p>
+<p>No conference fell in the window. Follow-up on Black Hat Europe
+(12-07 to 12-10), from one attendee report: 35 of 79 Arsenal tools and 9
+of 46 briefings covered AI. Pluto Security's "MCPocalypse" talk
+described more than 100 vulnerabilities in MCP servers, 39 with CVE
+numbers.</p>
+<p>Newsletter Roundup</p>
+<p>Unsupervised Learning No. 554 (12-18): OpenAI research on exploits
+that adapt to each target configuration, an ARTEX teardown, and a
+complaint about access to gated cyber models. Venture in Security:
+nothing new since 12-15. Software Strategies Blog (12-21): Gartner
+forecast changes. AISecHub: read through Telegram; it was the source for
+most of the new tools.</p>
+<p>Helmet Watch</p>
+<p>No funding or press news in the window. One catch-up: Helmet's Fall
+Release (2026-11-20) made browser AI protection generally available and
+added Intent Guard, an agent kill switch, an on-prem MCP gateway,
+injection blocking in tool responses and enforcement of Microsoft
+Purview policies. Earlier runs missed it, probably because it is
+published on resources.helmet.sh.</p>
+<p>Competitors: Formal is a new, well-funded overlap at $40M raised. RAD
+Security now has Arctic Wolf's channel behind it. JetStream launched its
+MCP catalog. No news surfaced for Runlayer, MintMCP, Sondera or
+Traceforce in one grouped search; Asymptote Labs, Guild.ai, Arrakis
+Security, Xpander and BAND were not searched this week.</p>
+<p>Integrity &amp; Process Notes</p>
+<p>Integrity check: zero hard failures and zero orphans remaining. One
+orphan was caught while logging tools (Tophant, maintainer of AI Beat)
+and given a company row.</p>
+<p>Stub pass: founders filled for nine Y Combinator companies (Tracecat,
+MindFort, Cotool, Casco, PromptArmor, ContextFort, GhostEye, Veria Labs,
+Unbound). ContextFort carries a caution because its launch text
+describes a different business.</p>
+<p>Correction to the last run: Formal, KonaSense, the Clutch
+announcement and the Salesforce-Noma report all fell inside its window
+and were missed.</p>
+<p>Carried forward: the regional sweep (BetaKit, Sifted, Inc42 and
+KrAsia) failed on a rejected search and was not repeated; Calcalist was
+covered. Duplicate rows for Exaforce, Token Security, 7AI, ZeroPath and
+Gray Swan still need a cleanup pass.</p>
 <p>Weekly Update — Week of 2026-12-07</p>
 <p>Run date 2026-12-18. Normal weekly run, widened to a 14-day window
 (2026-12-04 to 2026-12-18) because the previous successful run was 14
